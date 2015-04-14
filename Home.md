@@ -65,6 +65,9 @@ After each modification on the profile, a validation is by a administrator/moder
 *string* **label** [INDEX]  
 *double* **latitude** [INDEX]  
 *double* **longitude** [INDEX]  
+*date* **creation**  
+*date* **expiration**  
+*tlob* **registration_history**  
 *string* **postal address**   
 *string* **description**   
 *tlob* **availability**  
