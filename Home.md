@@ -6,7 +6,7 @@
 
 #### UC_1 - User location
 
-The user sets his position on a map with a clic or a typing his adresse on the magic-bar (see [UC_3 - Magic bar](https://github.com/tpape/Dynlocal/wiki#uc_3---magic-bar)).
+The user sets his position on a map with a clic or a typing his address on the magic-bar (see [UC_3 - Magic bar](https://github.com/tpape/Dynlocal/wiki#uc_3---magic-bar)).
 
 > **Technical notes** :  
 >We will use OpenStreetMap as map provider, and we will use a JavaScript library for the frontend integration (For example, [Leaflet](http://leafletjs.com/)). 
