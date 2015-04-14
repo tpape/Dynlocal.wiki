@@ -57,6 +57,7 @@ The owner can choose if his profile is visible or not on the user view. He can't
 After each modification on the profile, a validation is by a administrator/moderator is requiered before publishing. 
 
 ## Data model
+*tlob stand for text large object, and should be treated as a string or as a blob*
 
 ### Profile
  
