@@ -75,6 +75,7 @@ After each modification on the profile, a validation is by a administrator/moder
 *boolean* **visible**  
 
 ### Account
+see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before...
 
 *long* **id** [PK]  
 *string* **mail address**  
