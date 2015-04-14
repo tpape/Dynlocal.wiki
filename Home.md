@@ -87,6 +87,10 @@ After each modification on the profile, a validation is by a administrator/moder
 *long* **id** [PK]  
 *string* **label** [INDEX]  
 
+### Verification
+
+*long* **id_profile**  
+
 ### Account-Profile association
 
 *long* **id_profile**  
