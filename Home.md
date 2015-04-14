@@ -79,7 +79,6 @@ After each modification on the profile, a validation is by a administrator/moder
 *date* **expiration**  
 *tlob* **registration_history**  
 *long* **id_bid**   
-*string* **password**  
 *string* **name**  
 *string* **last_name**  
 *long* **latitude**  
