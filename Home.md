@@ -68,7 +68,8 @@ After each modification on the profile, a validation is by a administrator/moder
 *string* **postal address**   
 *string* **description**   
 *tlob* **availability**  
-*string* **contact**
+*string* **contact**  
+*boolean* **visible**  
 
 ### Account
 
