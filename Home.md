@@ -4,6 +4,11 @@
 
 ### Use cases
 
+#### UC_0 - Accessibility
+
+The application should determine if the client device is a mobile or desktop client and redirect the mobile client to the mobile version of the application.
+The application must implement internationnalisation since the begining (with [Django](https://docs.djangoproject.com/fr/1.8/topics/i18n/) by delivering JSON file that contains key-values that will be used by Angular and/or directly with [AngularJs](https://docs.angularjs.org/guide/i18n)).
+
 #### UC_1 - User location
 
 The user sets his position on a map with a clic or a typing his address on the magic-bar (see [UC_3](https://github.com/tpape/Dynlocal/wiki#uc_3---magic-bar)).
@@ -75,7 +80,7 @@ After each modification on the profile, a validation is by a administrator/moder
 *boolean* **visible**  
 
 ### Account
-see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before...
+see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before creating this table...
 
 *long* **id** [PK]  
 *string* **mail address**  
