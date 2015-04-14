@@ -50,8 +50,49 @@ The requiered fields are :
 	- latitude/longitude (map pointing)
 - A description of the activity 
 - Some tags 
-- Avaibility informations (season, schedule, ...)
+- Availability informations (season, schedule, ...)
 - Contact (phone number, mail address)
 
 The owner can choose if his profile is visible or not on the user view. He can't make it visible if all the requiered fields are not  filled.  
 After each modification on the profile, a validation is by a administrator/moderator is requiered before publishing. 
+
+## Data model
+
+### Profile
+ 
+*long* **id** [PK]  
+*string* **label** [INDEX]  
+*double* **latitude** [INDEX]  
+*double* **longitude** [INDEX]  
+*string* **postal address**   
+*string* **description**   
+*tlob* **availability**  
+*string* **contact**
+
+### Account
+
+*long* **id** [PK]  
+*string* **mail address**  
+*string* **password**  
+*string* **name**  
+*string* **last_name**  
+*long* **latitude**  
+*long* **longitude**  
+*tlob* **stared**
+
+### Tag
+
+*long* **id** [PK]  
+*string* **label** [INDEX]  
+
+### Account-Profile association
+
+*long* **id_profile**  
+*long* **id_account**
+
+### Tag-Profile association
+
+*long* **id_profile** [INDEX]  
+*long* **id_tag**   
+
+
