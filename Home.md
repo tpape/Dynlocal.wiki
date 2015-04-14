@@ -90,8 +90,8 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 *long* **id_bid**   
 *string* **name**  
 *string* **last_name**  
-*long* **latitude**  
-*long* **longitude**  
+*double* **latitude**  
+*double* **longitude**  
 *tlob* **stared**
 
 ### Tag
