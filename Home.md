@@ -13,7 +13,7 @@ The user sets his position on a map with a clic or a typing his address on the m
 
 #### UC_2 - Map based search
 
-The user defines a radius in km or duration to limit the search perimeter. Profiles that are located on this perimeter will be displayed as pin on the same map.
+The user defines a radius in km or duration (better) to limit the search perimeter. Profiles that are located on this perimeter will be displayed as pins on the same map.
 
 > **Technical notes** :  
 > The calculation of the perimeter should be based on real road circuit. The distance can be estimated by using a home-hosted service ([OSRM backend](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api)) or with a external commercial service ([graphhopper API](https://github.com/graphhopper/directions-api/blob/master/docs-matrix.md)).   
@@ -21,7 +21,7 @@ The user defines a radius in km or duration to limit the search perimeter. Profi
 
 #### UC_3 - Magic bar
 
-A search bar that provides lots of services, as setting user location, selecting a specific profile, searching for profiles with key-words, adding somme tags to limit the search results...
+A search bar that provides lots of services, as setting user location, selecting a specific profile, searching for profiles with key-words, adding somme tags to limit the search results...   
 
 #### UC_4 - User authentification
 
@@ -39,3 +39,19 @@ The user will be able to filter his search results with :
 - Location and radius
 - Key words
 - Pre-defined Tags
+
+#### UC_7 - Profile creation/administration
+
+A profile owner can create a profile with a simple form. A special page is dedicated to the profile owner registration and profile creation. This administration page has to be professionnal but simple, the target audience is not expected to have high internet browsing skills.  
+The requiered fields are : 
+- A profile name
+- A location : 
+	- postal address
+	- latitude/longitude (map pointing)
+- A description of the activity 
+- Some tags 
+- Avaibility informations (season, schedule, ...)
+- Contact (phone number, mail address)
+
+The owner can choose if his profile is visible or not on the user view. He can't make it visible if all the requiered fields are not  filled.  
+After each modification on the profile, a validation is by a administrator/moderator is requiered before publishing. 
