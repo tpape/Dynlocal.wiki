@@ -1,3 +1,0 @@
-## Application design
-
-### Data model
