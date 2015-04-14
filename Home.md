@@ -75,6 +75,10 @@ After each modification on the profile, a validation is by a administrator/moder
 
 *long* **id** [PK]  
 *string* **mail address**  
+*date* **creation**  
+*date* **expiration**  
+*tlob* **registration_history**  
+*long* **id_bid**   
 *string* **password**  
 *string* **name**  
 *string* **last_name**  
@@ -90,6 +94,12 @@ After each modification on the profile, a validation is by a administrator/moder
 ### Verification
 
 *long* **id_profile**  
+
+### Bid
+
+*long* **id_bid**
+*long* **id_profile**  
+*long* **id_account**  
 
 ### Account-Profile association
 
