@@ -101,7 +101,8 @@ After each modification on the profile, a validation is by a administrator/moder
 
 *long* **id_bid**  
 *long* **id_profile**  
-*long* **id_account**  
+*long* **id_account**    
+*date* **expiration**
 
 ### Account-Profile association
 
