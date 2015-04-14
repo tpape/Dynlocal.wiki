@@ -1,5 +1,3 @@
-# Dynlocal wiki
-
 ## Specifications
 
 ### Use cases
