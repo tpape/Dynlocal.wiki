@@ -97,7 +97,7 @@ After each modification on the profile, a validation is by a administrator/moder
 
 ### Bid
 
-*long* **id_bid**
+*long* **id_bid**  
 *long* **id_profile**  
 *long* **id_account**  
 
