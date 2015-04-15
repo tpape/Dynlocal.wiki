@@ -108,7 +108,7 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 
 *long* **id_bid**  
 *long* **id_profile**  
-*long* **id_account**
+*long* **id_account**  
 *date* **value**       
 *date* **expiration**
 
