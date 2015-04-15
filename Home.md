@@ -11,7 +11,7 @@ The application must implement internationnalisation since the begining (with [D
 
 #### UC_1 - User location
 
-The user sets his position on a map with a clic or a typing his address on the magic-bar (see [UC_3](https://github.com/tpape/Dynlocal/wiki#uc_3---magic-bar)).
+The user sets his position on a map with a clic or by typing his address on the magic-bar (see [UC_3](https://github.com/tpape/Dynlocal/wiki#uc_3---magic-bar)).
 
 > **Technical notes** :  
 >We will use OpenStreetMap as map provider, and a JavaScript library for the frontend integration (For example, [Leaflet](http://leafletjs.com/)). 
