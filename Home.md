@@ -30,7 +30,7 @@ A search bar that provides lots of services, as setting user location, selecting
 
 #### UC_4 - User authentification
 
-To limit the number of users (the point is we don't want to affraid profile owners with billions of visitors, they usualy are small structurs and that is a survival state), a regristration is requiered to access to the data. A unauthentified user only has access to the UC_1 and UC_2. But not to any profile detail other than the pin on the map. A registration is charged for. Some invitations will be given to the profile owners.   
+To limit the number of users (the point is we don't want to affraid profile owners with billions of visitors, they usualy are small structurs and that is a survival key point), a regristration is requiered to access to the data. A unauthentified user only has access to the UC_1 and UC_2. But not to any profile detail other than the pin on the map. A registration is charged for. Some invitations will be given to the profile owners.   
 By now, the term user will exclusivly refer to a registered user.
 
 #### UC_5 - Search results 
