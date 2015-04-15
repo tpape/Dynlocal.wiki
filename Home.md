@@ -92,7 +92,7 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 *string* **last_name**  
 *double* **latitude**  
 *double* **longitude**  
-*tlob* **stared**
+*long* **stared**
 
 ### Tag
 
@@ -110,6 +110,11 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 *long* **id_profile**  
 *long* **id_account**    
 *date* **expiration**
+
+### Account-Stred association
+
+*long* **id_account**   
+*long* **id_profile**   
 
 ### Account-Profile association
 
