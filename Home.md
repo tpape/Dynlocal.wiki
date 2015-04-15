@@ -111,7 +111,7 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 *long* **id_account**    
 *date* **expiration**
 
-### Account-Stred association
+### Stared-Profile association
 
 *long* **id_account**   
 *long* **id_profile**   
