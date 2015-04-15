@@ -102,6 +102,7 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 ### Verification
 
 *long* **id_profile**  
+*date* **creation**  
 
 ### Bid
 
