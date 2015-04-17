@@ -102,13 +102,12 @@ GA: generated automatically through django.contrib.auth
 * *boolean* **visible**  
 
 ### Profile_visitor  
-
-      ^---[Can't we include these fields on the User model ?]  
+^---[Can't we include these fields on the User model ?]  
 
 * *serial* **id** [PK]
 * *serial* **id_user**[FK]
-* *string* **labels_interested_in** [INDEX]
-               ^----[What for ?]
+* *string* **labels_interested_in** [INDEX]  
+               ^----[What for ?]  
 * *string* **img_path**  
               ^---[base64]  
 
