@@ -65,11 +65,6 @@ GA: generated automatically through django.contrib.auth
 * *long* **id_user**   
 * *long* **id_profile**   
 
-### Account-Profile association
-
-* *long* **id_profile**  
-* *long* **id_user**
-
 ### Tag-Profile association
 
 * *long* **id_profile** [INDEX]  
