@@ -71,62 +71,62 @@ see [django authentification service](https://docs.djangoproject.com/fr/1.8/topi
 
 GA: generated automatically through django.contrib.auth
 
-*serial* **id** [PK]       (GA)
-*string* **username**      (GA)    
-*string* **first_name**    (GA)
-*string* **last_name**     (GA)
-*string* **mail address**  (GA)
-*string* **password**      (GA)
-*date* **date_joined**     (GA)
-*date* **last_login**      (GA)
-*tlob* **registration_history**
-*serial* **id_bid**
+* *serial* **id** [PK] [GA]
+* *string* **username** [GA] 
+* *string* **first_name** [GA]
+* *string* **last_name**     [GA]
+* *string* **mail address**  [GA]
+* *string* **password**     [GA]
+* *date* **date_joined**     [GA]
+* *date* **last_login**     [GA]
+* *tlob* **registration_history**
+* *serial* **id_bid**
 
 ### Profile_contributer
  
-*serial* **id** [PK]
-*serial* **id_user** [FK]
-*string* **label** [INDEX]  
-*double* **latitude** [INDEX]  
-*double* **longitude** [INDEX]
-*string* **img_path**
-*string* **postal address**   
-*string* **description**   
-*tlob* **availability**  
-*string* **contact**  
-*boolean* **visible**  
-*boolean* **published**
+* *serial* **id** [PK]
+* *serial* **id_user** [FK]
+* *string* **label** [INDEX]  
+* *double* **latitude** [INDEX]  
+* *double* **longitude** [INDEX]
+* *string* **img_path**
+* *string* **postal address**   
+* *string* **description**   
+* *tlob* **availability**  
+* *string* **contact**  
+* *boolean* **visible**  
+* *boolean* **published**
 
 ### Profile_visitor
 
-*serial* **id** [PK]
-*serial* **id_user**[FK]
-*string* **labels_interested_in** [INDEX]
-*string* **img_path**
+* *serial* **id** [PK]
+* *serial* **id_user**[FK]
+* *string* **labels_interested_in** [INDEX]
+* *string* **img_path**
 
 ### Tag
 
-*long* **id** [PK]  
-*string* **label** [INDEX]  
+* *long* **id** [PK]  
+* *string* **label** [INDEX]  
 
 ### Bid
-*serial* **id_bid**
-*serial* **id_user**  //given to
-*serial* **id_profile** //issued for
-*String* **value**       
-*Date* **expiration**
+* *serial* **id_bid**
+* *serial* **id_user**  //given to
+* *serial* **id_profile** //issued for
+* *String* **value**       
+* *Date* **expiration**
 
 ### Stared-Profile association
 
-*long* **id_user**   
-*long* **id_profile**   
+* *long* **id_user**   
+* *long* **id_profile**   
 
 ### Account-Profile association
 
-*long* **id_profile**  
-*long* **id_user**
+* *long* **id_profile**  
+* *long* **id_user**
 
 ### Tag-Profile association
 
-*long* **id_profile** [INDEX]  
-*long* **id_tag**   
+* *long* **id_profile** [INDEX]  
+* *long* **id_tag**   
