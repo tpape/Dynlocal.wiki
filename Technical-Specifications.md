@@ -3,7 +3,8 @@
 ### Versions
 
 Django : [1.8](https://docs.djangoproject.com/en/1.8/releases/1.8/)  
-Python : [3.4.3](https://www.python.org/downloads/release/python-343/)
+Python : [3.4.3](https://www.python.org/downloads/release/python-343/)  
+AngularJS : [1.3.15](https://code.angularjs.org/1.3.15/docs/api)
 
 ### Template URLS
 
