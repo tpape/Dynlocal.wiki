@@ -1,5 +1,10 @@
 ## Technical specifications
 
+### Versions
+
+Django : [1.8](https://docs.djangoproject.com/en/1.8/releases/1.8/)
+Python : [3.4.3](https://www.python.org/downloads/release/python-343/)
+
 ### Template URLS
 
 * **Home page** (authentified or not) *[domain]/*   
