@@ -7,7 +7,8 @@ install virtualenv
 `$ pip install virtualenv`
 
 Generate your virtual environment in your workspace  
-`$ virtualenv <directory_name>`  
+`$ virtualenv --no-site-packages <venv_directory_name>`  
+> The venv directory could be created on [repository]/tmp/ and will not be tracked by Git. 
 
 ### Step 2. activating virtualenv
 
