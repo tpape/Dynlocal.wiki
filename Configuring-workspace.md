@@ -7,14 +7,14 @@ install virtualenv
 `$ pip install virtualenv`
 
 Generate your virtual environment in your workspace  
-`$ virtualenv <directory_name>`
+`$ virtualenv <directory_name>`  
 
 ### Step 2. activating virtualenv
 
 Go to the generated virtualenv files  
 
 **For Windows:**  
-Use the classic terminal (no powershell) 
+Use the classic terminal (no powershell)   
 `$ cd <directory_name>/Scripts `  
 **For LINUX/MAC**  
 `$ cd <directory_name>/bin`  
@@ -32,7 +32,7 @@ go back to your workspace root directory and install all the dependencies packag
 
 Make sure all of the files are installed:  
 
-`$ pip freeze > requirements.txt`
+`$ pip freeze > requirements.txt`  
 `$ cat requirements.txt`
 
 the list in requirements.txt has to match with the original file. (no changes)  
@@ -46,13 +46,13 @@ the list in requirements.txt has to match with the original file. (no changes)
 **For Windows:**  
 edit activate.bat with your favorite text editor. Before the `:END` line add the following :  
 
-`set "SECRET_KEY=<Generated_Djanog_Secret_KEY>"`
+`set "SECRET_KEY=<Generated_Djanog_Secret_KEY>"`  
 `set "DATABASE_URL=<postgres://username:password@localhost:port/database_name>"`
 
 **For MAC/Linux:**  
 Add the following lines at the end of bin/activate script of the virtualenv  
 
-`export SECRET_KEY=<Generated_Djanog_Secret_KEY>`
+`export SECRET_KEY=<Generated_Djanog_Secret_KEY>`  
 `export DATABASE_URL=<postgres://username:password@localhost:port/database_name>`
 
 ### Step. 6 Quit Virtual environment  
