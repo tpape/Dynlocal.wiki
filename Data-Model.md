@@ -3,10 +3,12 @@
 
 
 
-### User_Profile
+### UserProfile
 see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before creating this table...
 
 GA: generated automatically through django.contrib.auth
+OTO : one to one relationship
+MTM: many to many relationship
 
 * *serial* **id** [PK] [GA]
 * *string* **username** [GA]     
@@ -18,7 +20,7 @@ GA: generated automatically through django.contrib.auth
 * *date* **last_login**     [GA]
 * *tlob* **registration_history**  
 
-### Profile_contributer
+### ProfileContributer
  
 * *serial* **id** [PK]
 * *serial* **id_user** [OTO]  
@@ -32,32 +34,25 @@ GA: generated automatically through django.contrib.auth
 * *string* **contact**  
 * *boolean* **visible**  
 
-### Profile_visitor  
+### ProfileVisitor  
 
-* *serial* **id** [PK]
-* *serial* **id_user**[OneToONE]
+* *serial* **id** [PK]  
+* *serial* **id_user**[OTO]  
 * *string* **labels_interested_in** [INDEX]  
 * *base64* **img**  
-              
 * *serial* **id_bid**
+* *serial* **favorite**[MTM]  
+
 ### Tag
 
 * *long* **id** [PK]  
 * *string* **label** [INDEX]  
+* *serial* **tagged** [MTM]  
 
 ### Bid
+
 * *serial* **id_bid**
 * *serial* **id_user**  //given to
 * *serial* **id_profile** //issued for
-* *Date* **value**       
-* *Date* **expiration**
-
-### Stared-Profile association
-
-* *long* **id_user**   
-* *long* **id_profile**   
-
-### Tag-Profile association
-
-* *long* **id_profile** [INDEX]  
-* *long* **id_tag**   
+* *String* **duration**       
+* *Date* **expiration_date**
