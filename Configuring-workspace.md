@@ -32,8 +32,7 @@ go back to your workspace root directory and install all the dependencies packag
 
 Make sure all of the files are installed:  
 
-`$ pip freeze > requirements.txt`  
-`$ cat requirements.txt`
+`$ pip freeze`  
 
 the list in requirements.txt has to match with the original file. (no changes)  
 
