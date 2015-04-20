@@ -17,7 +17,6 @@ GA: generated automatically through django.contrib.auth
 * *date* **date_joined**     [GA]
 * *date* **last_login**     [GA]
 * *tlob* **registration_history**  
-* *serial* **id_bid**
 
 ### Profile_contributer
  
@@ -26,12 +25,10 @@ GA: generated automatically through django.contrib.auth
 * *string* **label** [INDEX]  
 * *double* **latitude** [INDEX]  
 * *double* **longitude** [INDEX]
-* *string* **img_path**  
-               ^----[base64]  
+* *base64* **img**  
 * *string* **postal address**   
 * *string* **description**   
-* *tlob* **availability**  
-            ^----[JSON]    
+* *tlob* **availability**  //Json  
 * *string* **contact**  
 * *boolean* **visible**  
 
@@ -40,9 +37,9 @@ GA: generated automatically through django.contrib.auth
 * *serial* **id** [PK]
 * *serial* **id_user**[OneToONE]
 * *string* **labels_interested_in** [INDEX]  
-* *string* **img_path**  
-              ^---[base64]  
-
+* *base64* **img**  
+              
+* *serial* **id_bid**
 ### Tag
 
 * *long* **id** [PK]  
