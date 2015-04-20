@@ -1,9 +1,9 @@
 ## Project Plan
 
-**Phase 1** - Proof of concept - Authentification not available, all of the data are public (secured API).  
+**Phase 1** - Proof of concept - Authentification available only for contributors, all of the data are public to visitors (secured API).  
 > Promoting the concept and attracting contributors and subventions.
    
-Phase 2 - Authentification - Authentification available but not requiered. Allow the user to manage a following list.  
+Phase 2 - Authentification - Authentification available but not requiered to visitors. Allow the user to manage a following list.  
 > Strong proof of the public interest
 
 Phase 3 - Authentification requiered - Idem P2 but unauthentified users won't be allowed to access to the data. 
