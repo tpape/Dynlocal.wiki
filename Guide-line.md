@@ -20,5 +20,5 @@ Phase 2 to 4 - SSL requiered for the authentification page, no need during the n
 
 **Phase 1** - No need, project member participation  
 **Phase 2** - Idem P1, but we can get some subventions by presenting the project to some local organisations (private or public).   
-****Phase 3** - Idem P2 + donations   **
+**Phase 3** - Idem P2 + donations   
 **Phase 4** - Self-financing   
