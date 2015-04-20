@@ -16,17 +16,17 @@ AngularJS : [1.3.15](https://code.angularjs.org/1.3.15/docs/api)
 
 #### RESTful API urls
 
-**Main URL :**  *api.[domain]/rest/*
+**Main URL :**  *[domain]/rest/*
 
 **User related :**  
-* **base URL** *api.[domain]/rest/user/*
-* **stared profile** *api.[domain]/rest/user/[id_user]/star/[id_profile]*
+* **base URL** *[domain]/rest/user/*
+* **stared profile** *[domain]/rest/user/[id_user]/star/[id_profile]*
 
 **Profile related :**
-* **base URL** *api.[domain]/rest/profile/*
+* **base URL** *[domain]/rest/profile/*
 
 **Search related :**
-* **base URL** *api.[domain]/rest/search/*
+* **base URL** *[domain]/rest/search/*
 
 ### Front end
 
