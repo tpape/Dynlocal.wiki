@@ -3,7 +3,7 @@
 
 
 
-### User
+### UserProfile
 see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before creating this table...
 
 GA: generated automatically through django.contrib.auth
