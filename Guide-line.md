@@ -14,7 +14,7 @@ Phase 4 - Authentification + subscription - Idem P3 with a charged subscription.
 
 ## Security  
 
-Phase 2 to 4 - SSL requiered for the authentification page, no need during the normal lifecycle, free host HTTPS URL.
+Phase 2 to 4 - SSL requiered for the authentification page, no need during the normal lifecycle, free host HTTPS URL can be used.
 
 ## Financing
 
