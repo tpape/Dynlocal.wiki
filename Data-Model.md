@@ -4,11 +4,11 @@
 
 
 ### UserProfile
-see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before creating this table...
+see [django authentification service](https://docs.djangoproject.com/fr/1.8/topics/auth/) before creating this table...  
 
 GA: generated automatically through django.contrib.auth
-OTO : one to one relationship
-MTM: many to many relationship
+OTO:<table_name> : one to one relationship
+MTM:<table_name> : many to many relationship
 
 * *serial* **id** [PK] [GA]
 * *string* **username** [GA]     
@@ -23,7 +23,7 @@ MTM: many to many relationship
 ### ProfileContributer
  
 * *serial* **id** [PK]
-* *serial* **id_user** [OTO]  
+* *serial* **id_user** [OTO:UserProfile]  
 * *string* **label** [INDEX]  
 * *double* **latitude** [INDEX]  
 * *double* **longitude** [INDEX]
@@ -37,17 +37,17 @@ MTM: many to many relationship
 ### ProfileVisitor  
 
 * *serial* **id** [PK]  
-* *serial* **id_user**[OTO]  
+* *serial* **id_user**[OTO:UserProfile]  
 * *string* **labels_interested_in** [INDEX]  
 * *base64* **img**  
 * *serial* **id_bid**
-* *serial* **favorite**[MTM]  
+* *serial* **favorite**[MTM:ProfileContributer]  
 
 ### Tag
 
 * *long* **id** [PK]  
 * *string* **label** [INDEX]  
-* *serial* **tagged** [MTM]  
+* *serial* **tagged** [MTM:ProfileContributer]  
 
 ### Bid
 
